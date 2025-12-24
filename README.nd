@@ -1,0 +1,18 @@
+# Binance Futures Testnet Trading Bot
+
+A simplified trading bot using Python and Binance Futures Testnet.
+
+## Features
+- Market, Limit, Stop-Limit orders
+- Buy & Sell support
+- CLI-based input
+- Logging & error handling
+- Modular and reusable code
+
+## Setup
+1. Create Binance Testnet API keys
+2. Install dependencies
+3. Run main.py
+
+## Disclaimer
+This bot is for educational purposes only.
